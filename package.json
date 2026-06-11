@@ -1,0 +1,15 @@
+{
+  "name": "hotel-villa-listing",
+  "version": "1.0.0",
+  "description": "A college mini-project for hotel and villa listings",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.19.2",
+    "mongoose": "^8.2.0"
+  }
+}

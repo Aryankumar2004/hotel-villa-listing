@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | StayFinder</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <%- include('partials/navbar') %>
+
+    <main class="container" style="max-width: 600px; margin-top: 40px;">
+        <h1 style="margin-bottom: 10px; text-align: center;">Contact & Enquiry</h1>
+        <p style="color: var(--light-gray); text-align: center; margin-bottom: 30px;"> Entre your query</p>
+
+        <% if (success) { %>
+            <div style="background-color: #d4edda; color: #155724; padding: 15px; border-radius: 8px; margin-bottom: 20px; text-align: center; font-weight: 500;">
+                <%= success %>
+            </div>
+        <% } %>
+
+        <form action="/contact" method="POST" style="display: flex; flex-direction: column; gap: 20px; border: 1px solid #ccc; padding: 30px; border-radius: var(--border-radius); box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+            <div>
+                <label style="display: block; font-weight: 600; margin-bottom: 8px;">Full Name</label>
+                <input type="text" name="name" required style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; outline: none;">
+            </div>
+            
+            <div>
+                <label style="display: block; font-weight: 600; margin-bottom: 8px;">Email Address</label>
+                <input type="email" name="email" required style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; outline: none;">
+            </div>
+
+            <div>
+                <label style="display: block; font-weight: 600; margin-bottom: 8px;">Subject</label>
+                <input type="text" name="subject" required style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; outline: none;">
+            </div>
+
+            <div>
+                <label style="display: block; font-weight: 600; margin-bottom: 8px;">Message</label>
+                <textarea name="message" rows="5" required style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; outline: none; resize: none;"></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="padding: 14px; font-size: 16px; width: 100%;">Submit Message</button>
+        </form>
+    </main>
+
+    <%- include('partials/footer') %>
+
+</body>
+</html>

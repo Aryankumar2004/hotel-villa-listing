@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= property.name %> | Details</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <%- include('partials/navbar') %>
+
+    <main class="container detail-container">
+        <h1 class="detail-title"><%= property.name %></h1>
+        <div class="detail-meta">
+            <span>⭐ <%= property.rating %></span> &middot; 
+            <span><%= property.type %> in <strong><%= property.location %>, India</strong></span>
+        </div>
+
+        <div class="detail-image-box">
+            <img src="<%= property.image %>" alt="<%= property.name %>">
+        </div>
+
+        <div class="detail-content">
+            <div class="detail-info">
+                <h2>Description</h2>
+                <p><%= property.description %></p>
+                <hr>
+                <h3>What this place offers</h3>
+                <ul class="amenities">
+                    <li>📶 Free High-Speed Wi-Fi</li>
+                    <li>❄️ Air Conditioning</li>
+                    <li>🚗 Free Parking on Premises</li>
+                    <li>🍳 Complimentary Breakfast</li>
+                </ul>
+            </div>
+            
+            <div class="booking-box">
+                <h3>₹<%= property.price %> <span class="light">/ night</span></h3>
+                <button class="btn btn-block" onclick="alert('Booking feature coming soon!')">Book Now</button>
+            </div>
+        </div>
+    </main>
+
+    <%- include('partials/footer') %>
+
+</body>
+</html>

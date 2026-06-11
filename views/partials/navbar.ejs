@@ -1,0 +1,13 @@
+ <nav class="navbar">
+    <div class="nav-container">
+        <a href="/" class="logo">🏨 StayFinder</a>
+        <form action="/" method="GET" class="search-bar">
+            <input type="text" name="location" placeholder="Search by destination (e.g. Goa, Manali)" value="<%= typeof searchLocation !== 'undefined' ? searchLocation : '' %>">
+            <button type="submit">🔍 Search</button>
+        </form>
+        <div class="nav-links" style="display: flex; gap: 20px; align-items: center;">
+            <a href="/">Home</a>
+            <a href="/contact" style="color: var(--text-color); font-weight: 500; text-decoration: none;">Contact</a>
+        </div>
+    </div>
+</nav>
